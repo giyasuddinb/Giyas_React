@@ -1,0 +1,10 @@
+.hero_area {
+  display: flex;
+  width: 1160px;
+  height: 90%;
+  background: #DDF4E7;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  color: black;
+}

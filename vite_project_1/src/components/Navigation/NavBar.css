@@ -1,0 +1,13 @@
+.navbar_container {
+  background: #67c090;
+  padding: 20px 10px;
+  /* width: 1240px; */
+}
+
+.navbar_container a {
+  margin: 20px;
+  color: black;
+}
+.navbar_container a:hover {
+  color: #535bf2;
+}
